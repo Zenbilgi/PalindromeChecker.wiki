@@ -24,7 +24,7 @@ The program will output whether the entered string is a palindrome or not.
 **Example**:
 
 Enter a string:  Ey edip Adana'da pide ye! 
-"Ey edip Adana'da pide ye! " is a polindrome.
+"Ey edip Adana'da pide ye! " is a palindrome.
 
 Enter a string: A man, a plan, a canal, Panama!
 "A man, a plan, a canal, Panama!" is a palindrome.
