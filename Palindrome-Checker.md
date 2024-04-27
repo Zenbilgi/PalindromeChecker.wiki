@@ -1,3 +1,4 @@
+This C# program checks whether a given string is a palindrome or not.
 
 The program prompts the user to enter a string, then it removes any spaces and punctuation marks from the string and converts it to lowercase. After that, it compares the original string with its reverse to determine if it's a palindrome. The result is then displayed to the user.
 
